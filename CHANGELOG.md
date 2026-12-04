@@ -1,3 +1,10 @@
+## [1.3.4](https://github.com/derkoenigeu/netcup-dyndns/compare/1.3.3...1.3.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** override bundled npm to 11.21.3 (patched undici) ([c7c85e3](https://github.com/derkoenigeu/netcup-dyndns/commit/c7c85e3d4dd4a3ad68a765bf8233b1a85471e8fd))
+
 ## [1.3.3](https://github.com/derkoenigeu/netcup-dyndns/compare/1.3.2...1.3.3) (2026-11-03)
 
 
