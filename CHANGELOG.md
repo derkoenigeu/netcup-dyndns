@@ -1,3 +1,10 @@
+## [1.3.5](https://github.com/derkoenigeu/netcup-dyndns/compare/1.3.4...1.3.5) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** pin cross-spawn to 7.1.x (patched) ([08e3ee5](https://github.com/derkoenigeu/netcup-dyndns/commit/08e3ee58313a16ea2464de97f9a58af2ab1becbe))
+
 ## [1.3.4](https://github.com/derkoenigeu/netcup-dyndns/compare/1.3.3...1.3.4) (2026-12-04)
 
 
